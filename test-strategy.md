@@ -1,4 +1,4 @@
-Errores encontrados y soluciones aplicadas
+Errores encontrados y soluciones aplicadas:
 
 
 1. Número aleatorio incorrecto: 

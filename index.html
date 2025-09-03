@@ -70,21 +70,23 @@
 
     if (userGuess === randomNumber) {
       lastResult.textContent = 'Felicitaciones! adivinaste el número!';
-      lastResult.style.color = 'green';
+      lastResult.style.backgroundColor = 'green';  // Fondo verde
+      lastResult.style.color = 'white';            // Texto blanco
       lowOrHi.textContent = '';
       setGameOver();
     } else if (guessCount === ATTEMPTS) {
-      lastResult.textContent = '!!!Pérdistes!!!';
-      lastResult.style.color = 'red';
+      lastResult.textContent = '!!!Perdiste!!! El número era: ' + randomNumber;
+      lastResult.style.backgroundColor = 'red';    // Fondo rojo
+      lastResult.style.color = 'white';            // Texto blanco
       setGameOver();
     } else {
-      lastResult.textContent = 'Incorrecto!';
-      lastResult.style.color = 'black';
       if (userGuess < randomNumber) {
-        lowOrHi.textContent = 'El número es mayor!';
+        lastResult.textContent = 'Incorrecto! El número es mayor!';
       } else {
-        lowOrHi.textContent = 'El número es menor!';
+        lastResult.textContent = 'Incorrecto! El número es menor!';
       }
+      lastResult.style.backgroundColor = 'black';  // Fondo negro
+      lastResult.style.color = 'white';            // Texto blanco
     }
 
     guessCount++;
